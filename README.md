@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Crimson aura banner" width="1000" />
+  <img src="banner.svg" alt="Crimson aura banner" width="1000" />
 </div>
 
 <div align="center" style="position:relative; width:260px; height:260px; margin:-70px auto 0;">
-  <img src="assets/avatar-aura.svg" alt="Red aura around avatar" style="position:absolute; inset:0; width:260px; height:260px;" />
+  <img src="avatar-aura.svg" alt="Red aura around avatar" style="position:absolute; inset:0; width:260px; height:260px;" />
   <img src="https://github.com/abuubaida9871-bot.png" alt="abuubaida9871-bot avatar" style="position:absolute; width:180px; height:180px; border-radius:50%; left:40px; top:40px; border:3px solid #ff2222; box-shadow:0 0 25px rgba(255,30,30,.85);" />
 </div>
 
