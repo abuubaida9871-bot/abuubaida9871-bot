@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Crimson aura banner">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="55%" r="70%">
+      <stop offset="0%" stop-color="#2c060c"/>
+      <stop offset="55%" stop-color="#100309"/>
+      <stop offset="100%" stop-color="#060207"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="52%" r="55%">
+      <stop offset="0%" stop-color="#ff3b3b" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#d10f0f" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#d10f0f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#ff2b2b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff2b2b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff2b2b" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="txtglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <ellipse cx="600" cy="160" rx="360" ry="170" fill="url(#glow)"/>
+
+  <g filter="url(#blur)">
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(0 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(22.5 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="0.2s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(45 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(67.5 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="0.6s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(90 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.1s" begin="0.8s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(112.5 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.7s" begin="1s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(135 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.3s" begin="1.2s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(157.5 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.5s" begin="1.4s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(180 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="1.6s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(202.5 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="1.8s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(225 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="2s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(247.5 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="2.2s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(270 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.1s" begin="2.4s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(292.5 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.7s" begin="2.6s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(315 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.3s" begin="2.8s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="600" cy="160" rx="290" ry="26" fill="url(#ray)" transform="rotate(337.5 600 160)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.5s" begin="3s" repeatCount="indefinite"/></ellipse>
+  </g>
+
+  <ellipse cx="600" cy="160" rx="120" ry="70" fill="url(#glow)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2.4s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <text x="600" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="bold" letter-spacing="8" fill="#ff4d4d" filter="url(#txtglow)">CRIMSON AURA</text>
+  <text x="600" y="216" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" letter-spacing="4" fill="#e0b0b0">ITACHI THEME · @ABUUBAIDA9871-BOT</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="Red aura around avatar">
+  <defs>
+    <radialGradient id="ring" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff2b2b" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#ff2b2b" stop-opacity="0"/>
+      <stop offset="80%" stop-color="#ff3b3b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff1a1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ff2b2b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff2b2b" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <circle cx="150" cy="150" r="130" fill="url(#ring)">
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <g filter="url(#blur)">
+    <path d="M110 165 C108 130 96 100 118 70 C132 105 126 130 128 165 Z" fill="url(#flame)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.3s" repeatCount="indefinite"/></path>
+    <path d="M150 150 C147 105 138 70 150 30 C162 70 153 105 150 150 Z" fill="url(#flame)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" begin="0.3s" repeatCount="indefinite"/></path>
+    <path d="M190 165 C192 130 204 100 182 70 C168 105 174 130 172 165 Z" fill="url(#flame)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.1s" begin="0.6s" repeatCount="indefinite"/></path>
+    <path d="M75 185 C60 165 55 145 70 125 C84 148 82 165 88 185 Z" fill="url(#flame)"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.8s" begin="0.9s" repeatCount="indefinite"/></path>
+    <path d="M225 185 C240 165 245 145 230 125 C216 148 218 165 212 185 Z" fill="url(#flame)"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.5s" begin="1.2s" repeatCount="indefinite"/></path>
+  </g>
+
+  <circle cx="150" cy="150" r="100" fill="#0c0407"/>
+</svg>
